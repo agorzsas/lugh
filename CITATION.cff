@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use Lugh in published work, please cite it as below."
+type: software
+title: "Lugh: Linear Unmixing GUI for Hyperspectral data"
+abstract: >-
+  Free desktop program for vibrational spectroscopic data (Raman, IR,
+  O-PTIR): single spectra, series, 2D maps and 3D stacks, with MCR-ALS,
+  cleaning, pre-processing, exploring, peak fitting, reference matching and
+  multivariate models.
+authors:
+  - family-names: "Gorzsás"
+    given-names: "András"
+    affiliation: "Umeå University"
+    orcid: "https://orcid.org/0000-0002-2298-8844"
+version: "3.7.0"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24929781"
+license: GPL-3.0-only
+repository-code: "https://github.com/agorzsas/lugh"
+url: "https://github.com/agorzsas/lugh/releases/latest"
+keywords:
+  - Raman spectroscopy
+  - infrared spectroscopy
+  - hyperspectral imaging
+  - MCR-ALS
+  - chemometrics

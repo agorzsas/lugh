@@ -32,6 +32,26 @@ The user manual is built in (Help › User manual, F1) and is also attached
 to each release as a PDF. Example datasets with answer sheets come with the
 program, for learning and teaching.
 
+## Reference library
+
+From version 3.7, Lugh can search the Lugh reference library: about 34,000
+measured Raman, FTIR and NIR spectra of minerals, polymers, soils, pigments
+and plant cell-wall materials, for non-commercial use (CC BY-NC 4.0). It is
+a separate, optional download from Zenodo:
+[doi:10.5281/zenodo.24925479](https://doi.org/10.5281/zenodo.24925479).
+See section 9.5 of the manual.
+
+## How to cite
+
+If you use Lugh in published work, please cite it as:
+
+> Gorzsás, A. Lugh: Linear Unmixing GUI for Hyperspectral data (version
+> X.Y.Z). Zenodo. https://doi.org/10.5281/zenodo.24929781
+
+This DOI covers all versions and always leads to the newest; each version
+also has its own DOI, listed on the Zenodo page. GitHub's "Cite this
+repository" button gives the same in APA and BibTeX.
+
 ## Your data stay on your computer
 
 Lugh runs entirely on your own computer. It never sends your data, or
